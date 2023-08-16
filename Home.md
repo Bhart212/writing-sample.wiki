@@ -1,7 +1,5 @@
 # Heading 1
 
-![](https://github.com/Bhart212/writing-sample.git)
-
 Here is my text.
 
 |col1|col2|col3|
@@ -22,3 +20,8 @@ Welcome to the writing-sample wiki!
 **test**
 
 [b.hart212@yahoo.com](mailto:b.hart212@yahoo.com)
+
+# Table of Contents
+1.[My Topic Title](#My-Topic-Title)
+
+2.[My topic subtitle](#my-topic-subtitle)
